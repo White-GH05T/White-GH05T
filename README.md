@@ -5,9 +5,11 @@ Glass visuals live in /assets (SVG). Edit them there.
 
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="Abdul Rahman — Full Stack Developer, Dubai" />
+<a href="https://www.abdrahman.in"><img src="assets/hero.svg" width="100%" alt="Abdul Rahman — Full Stack Developer, Dubai" /></a>
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3000&pause=800&color=93C5FD&center=true&vCenter=true&repeat=true&width=760&lines=AI+Full+Stack+Developer+%40+Digital+Point+Tech;Building+AI-powered+hiring+%26+career+platforms;React+%C2%B7+Angular+%C2%B7+Flutter+%C2%B7+Laravel+%C2%B7+NestJS;AI-augmented+workflow%2C+engineering+rigor" alt="Typing intro" />
+<a href="https://www.abdrahman.in">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3000&pause=800&color=93C5FD&center=true&vCenter=true&repeat=true&width=760&lines=AI+Full+Stack+Developer+%40+Digital+Point+Tech;Building+AI-powered+hiring+%26+career+platforms;React+%C2%B7+Angular+%C2%B7+Flutter+%C2%B7+Laravel+%C2%B7+NestJS;AI-augmented+workflow%2C+engineering+rigor" alt="Typing intro" />
+</a>
 
 <a href="https://www.abdrahman.in"><img src="https://img.shields.io/badge/Portfolio-abdrahman.in-ffffff?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=6366f1&color=1e1b4b" /></a>
 <a href="https://www.linkedin.com/in/abdul-rahman-fullstack-developer"><img src="https://img.shields.io/badge/LinkedIn-Connect-1e1b4b?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A66C2" /></a>
@@ -21,14 +23,14 @@ Glass visuals live in /assets (SVG). Edit them there.
 
 <img src="assets/h-work.svg" width="100%" alt="Featured Work" />
 
-<img src="assets/p-joboxy.svg" width="49%" alt="Joboxy" />
-<img src="assets/p-makethecv.svg" width="49%" alt="MakeTheCV" />
-<img src="assets/p-onetalent.svg" width="49%" alt="OneTalent.ai" />
-<img src="assets/p-sendthecv.svg" width="49%" alt="SendTheCV" />
-<img src="assets/p-tadbeer.svg" width="49%" alt="Tadbeer" />
-<img src="assets/p-uaedrivers.svg" width="49%" alt="UAEDrivers" />
-<img src="assets/p-housekeepingco.svg" width="49%" alt="HousekeepingCo" />
-<img src="assets/p-cornea.svg" width="49%" alt="Cornea" />
+<a href="https://joboxy.com/"><img src="assets/p-joboxy.svg" width="49%" alt="Joboxy" /></a>
+<a href="https://www.makethecv.com/"><img src="assets/p-makethecv.svg" width="49%" alt="MakeTheCV" /></a>
+<a href="https://onetalent.ai/"><img src="assets/p-onetalent.svg" width="49%" alt="OneTalent.ai" /></a>
+<a href="https://sendthecv.com/"><img src="assets/p-sendthecv.svg" width="49%" alt="SendTheCV" /></a>
+<a href="https://www.tadbeer.co/"><img src="assets/p-tadbeer.svg" width="49%" alt="Tadbeer" /></a>
+<a href="https://www.uaedrivers.com/"><img src="assets/p-uaedrivers.svg" width="49%" alt="UAEDrivers" /></a>
+<a href="https://www.housekeepingco.com/"><img src="assets/p-housekeepingco.svg" width="49%" alt="HousekeepingCo" /></a>
+<a href="https://www.caresoftglobal.com/cornea/"><img src="assets/p-cornea.svg" width="49%" alt="Cornea" /></a>
 
 </div>
 
@@ -131,8 +133,7 @@ Glass visuals live in /assets (SVG). Edit them there.
 
 <img src="assets/h-analytics.svg" width="100%" alt="GitHub Analytics" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=White-GH05T&show_icons=true&count_private=true&rank_icon=github&hide_border=false&border_radius=20&bg_color=0a0f1f&border_color=312e81&title_color=c4b5fd&icon_color=22d3ee&text_color=e2e8f0&ring_color=38bdf8" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=White-GH05T&layout=compact&hide_border=false&border_radius=20&bg_color=0a0f1f&border_color=312e81&title_color=c4b5fd&text_color=e2e8f0" />
+<img src="https://raw.githubusercontent.com/White-GH05T/White-GH05T/metrics/activity.svg" width="100%" alt="Monthly activity" />
 
 <img src="https://streak-stats.demolab.com?user=White-GH05T&background=0a0f1f&border=312e81&border_radius=20&ring=38bdf8&fire=818cf8&currStreakLabel=7dd3fc&sideLabels=67e8f9&dates=94a3b8&currStreakNum=ffffff&sideNums=ffffff&stroke=312e81" />
 
@@ -156,6 +157,6 @@ Glass visuals live in /assets (SVG). Edit them there.
 <a href="https://profile.indeed.com/p/abdulrahmanm-cf06vk0"><img src="https://img.shields.io/badge/Indeed-003A9B?style=for-the-badge&logo=indeed&logoColor=white" /></a>
 <a href="https://www.instagram.com/whit3_gh0st"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
 
-<img src="assets/footer.svg" width="100%" alt="Let's build the next version properly." />
+<a href="https://www.abdrahman.in/contact"><img src="assets/footer.svg" width="100%" alt="Let's build the next version properly." /></a>
 
 </div>
