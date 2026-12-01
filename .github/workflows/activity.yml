@@ -1,0 +1,31 @@
+# Builds the glass "Monthly activity" card shown in the README
+# and publishes it to the "metrics" branch.
+name: Generate activity card
+
+on:
+  schedule:
+    - cron: "41 1 * * *"   # daily
+  workflow_dispatch:        # run manually from the Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build activity.svg
+        run: python3 .github/scripts/stats_card.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_LOGIN: ${{ github.repository_owner }}
+          OUT_DIR: dist
+
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: metrics
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
