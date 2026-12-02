@@ -32,7 +32,7 @@ Glass visuals live in /assets (SVG). Edit them there.
 <a href="https://www.housekeepingco.com/"><img src="assets/p-housekeepingco.svg" width="49%" alt="HousekeepingCo" /></a>
 <a href="https://www.caresoftglobal.com/cornea/"><img src="assets/p-cornea.svg" width="49%" alt="Cornea" /></a>
 
-</div> 
+</div>
 
 <details>
 <summary><b>🗂️ Project history: all 23 projects</b> · <i>click to expand</i></summary>
