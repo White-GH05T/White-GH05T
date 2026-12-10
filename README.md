@@ -8,7 +8,7 @@ Glass visuals live in /assets (SVG). Edit them there.
 <a href="https://www.abdrahman.in"><img src="assets/hero.svg" width="100%" alt="Abdul Rahman — Full Stack Developer, Dubai" /></a>
 
 <a href="https://www.abdrahman.in">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3000&pause=800&color=93C5FD&center=true&vCenter=true&repeat=true&width=760&lines=AI+Full+Stack+Developer+%40+Digital+Point+Tech;Building+AI-powered+hiring+%26+career+platforms;React+%C2%B7+Angular+%C2%B7+Flutter+%C2%B7+Laravel+%C2%B7+NestJS;AI-augmented+workflow%2C+engineering+rigor" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3000&pause=800&color=93C5FD&center=true&vCenter=true&repeat=true&width=760&lines=AI+Full+Stack+Developer+%40+Digital+Point+Tech;Building+AI-powered+hiring+%27+career+platforms;React+%C2%B7+Angular+%C2%B7+Flutter+%C2%B7+Laravel+%C2%B7+NestJS;AI-augmented+workflow%2C+engineering+rigor" alt="Typing intro" />
 </a>
 
 <a href="https://www.abdrahman.in"><img src="https://img.shields.io/badge/Portfolio-abdrahman.in-ffffff?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=6366f1&color=1e1b4b" /></a>
@@ -16,7 +16,7 @@ Glass visuals live in /assets (SVG). Edit them there.
 <a href="mailto:myselfabdul004@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hello-1e1b4b?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0284c7" /></a>
 <img src="https://komarev.com/ghpvc/?username=White-GH05T&style=for-the-badge&color=1e1b4b&label=PROFILE+VIEWS&labelColor=4338ca" />
 
-<img src="assets/stats.svg" width="100%" alt="6+ years · 20+ products · 23 live projects · 5 companies · AR/VR" />
+<img src="assets/stats.svg" width="100%" alt="7+ years · 20+ products · 23 live projects · 5 companies · AR/VR" />
 
 <img src="assets/h-about.svg" width="100%" alt="About Me" />
 <img src="assets/about.svg" width="100%" alt="About me and quick facts" />
