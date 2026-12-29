@@ -1,6 +1,6 @@
 <!---
 White-GH05T/White-GH05T is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-Bento graphics live in /assets. The activity card is built daily by .github/workflows/activity.yml.
+Bento graphics live in /assets. The activity and streak cards are built daily by .github/workflows/activity.yml using profile-cards-action.
 --->
 
 <div align="center">
@@ -109,8 +109,10 @@ Bento graphics live in /assets. The activity card is built daily by .github/work
 
 <img src="https://raw.githubusercontent.com/White-GH05T/White-GH05T/metrics/activity.svg" width="100%" alt="Monthly activity" />
 
-<img src="https://streak-stats.demolab.com?user=White-GH05T&background=111114&border=26262b&border_radius=28&ring=818cf8&fire=fbbf24&currStreakLabel=a5b4fc&sideLabels=a1a1aa&dates=71717a&currStreakNum=f4f4f5&sideNums=f4f4f5&stroke=26262b" width="49%" />
+<img src="https://raw.githubusercontent.com/White-GH05T/White-GH05T/metrics/streak.svg" width="49%" alt="Current and longest streak" />
 <img src="https://ghchart.rshah.org/6366f1/White-GH05T" width="49%" alt="Contribution chart" />
+
+<sub>Cards built daily with <a href="https://github.com/White-GH05T/profile-cards-action">profile-cards-action</a>, my self-hosted alternative to third-party stat services.</sub>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/White-GH05T/White-GH05T/output/github-snake-dark.svg" />
